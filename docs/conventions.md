@@ -11,7 +11,8 @@ Folders answer "what is this?". Status is a field in the file, so a draft NPC be
 | An organization | `World/Factions/<Name>.md` |
 | Cosmology, history, the calendar | `World/Lore/<Subject>.md` |
 | A unique item | `World/Items/<Name>.md` |
-| System and edition, house rules, safety tools, rulings | `Table/` |
+| Rules system and setting | `Table/System.md` |
+| House rules, safety tools, rulings | `Table/` |
 | A player character's story, goals and bonds | `Party/<Name>.md` |
 | Shared gold and loot | `Party/Treasury.md` |
 | The plan for the next session | `Prep/Next_Session.md`, overwritten each time |
@@ -46,7 +47,7 @@ Session logs are history: correct one with a dated note, not a silent rewrite. E
 ```yaml
 ---
 status: draft        # draft | canon | superseded
-sources: []          # session dates, Sources/ files, or "DM"
+sources: []          # session dates, Sources/ files, "DM", or a book and page
 ---
 ```
 

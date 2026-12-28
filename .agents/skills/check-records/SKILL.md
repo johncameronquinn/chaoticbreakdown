@@ -22,14 +22,15 @@ Read `AGENTS.md` and `docs/conventions.md` first. They define the order of autho
 ## Checks
 
 1. **Spoilers in `Player/`.** A file there links or refers to a path outside `Player/`. A file there states something no session log shows the characters learning, or something that appears only under "Secrets" or in `Prep/`.
-2. **No source.** A statement in `Sessions/`, `State/`, `Party/` or a `status: canon` record has no source, or cites a session that does not say it. With the DM's notes in scope, a session log states something the notes do not, or states it more firmly than they do.
+2. **No source.** A statement in `Sessions/`, `State/`, `Party/` or a `status: canon` record has no source, or cites a session that does not say it. Background from Pathfinder 1e lore counts as sourced when it names its book. With the DM's notes in scope, a session log states something the notes do not, or states it more firmly than they do.
 3. **Contradictions.** Two records disagree. Name both paths and which ranks higher. Do not choose a winner.
 4. **Prep as history.** A session log or a state file records something found only in `Prep/`.
 5. **Guessed values.** A number, date, name or payer that its source leaves open has been filled in instead of written as unknown.
 6. **Status.** A new record is not `status: draft`. A status changed to `canon` with no DM instruction named in the change.
 7. **Links and paths.** A relative link does not resolve. A file sits somewhere `docs/conventions.md` does not put it, or is named against its rules.
 8. **Keep out.** Credentials, a real person's details, or long passages of published rules or adventure text.
-9. **XP.** Where `README.md` is in scope: a total does not equal the sum of its ledger lines, or XP changed with no DM request named in the change.
+9. **Wrong system.** Pathfinder mechanics given as 5e rules, or lore from a D&D setting or Pathfinder 2e given as this world's.
+10. **XP.** Where `README.md` is in scope: a total does not equal the sum of its ledger lines, or XP changed with no DM request named in the change.
 
 ## Report
 
