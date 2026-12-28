@@ -6,7 +6,7 @@
 - Explicit DM decisions override earlier material. Approved canon governs durable facts; session logs establish events; state files establish latest recorded status; adventures establish preparation, not events.
 - Do not promote brainstorms, optional variants, unresolved questions or unplayed preparation to canon. Ask before promoting major new facts.
 - Flag conflicts with exact source references; do not silently reconcile them. Record unknowns explicitly.
-- Do not import real campaign material while the repository is public. Verify privacy before migration. Player-facing labels are not access control.
+- The repository is intentionally public to enable contribution and assistance. DM-only labels identify intended audience and spoilers, not access restrictions. Readers may choose whether to read spoilers. Before importing, exclude credentials, private personal information, and material not authorized for public redistribution.
 
 ## Authoring
 
@@ -20,7 +20,7 @@
 
 ## Change workflow
 
-- Use a branch and PR for substantive changes; describe evidence, affected records, uncertainties, and proposed canon changes.
+- Welcome public contributions through issues and PRs; follow CONTRIBUTING.md. Use a branch and PR for substantive changes; describe evidence, affected records, uncertainties, and proposed canon changes.
 - After play, append a dated session record and update relevant state and approved references together. Never convert unused preparation into history.
 - Never interpret missing data as zero, completed, or false. Do not modify existing XP tracking without explicit instruction.
 - Require DM review before merging substantive changes.

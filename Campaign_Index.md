@@ -14,6 +14,6 @@ Start here. Read [AGENTS.md](AGENTS.md) and open only the records relevant to th
 | [Development](Development/README.md) | Unapproved ideas and alternatives |
 | [Templates](Templates/README.md) | Blank authoring patterns |
 
-See [repository design](docs/Repository_Design.md) for conventions. The existing root README and its XP tracking are preserved separately.
+See [repository design](docs/Repository_Design.md) for conventions and [contribution guidelines](CONTRIBUTING.md) for how to help. The repository is intentionally public and contains DM-facing material; readers choose whether to encounter spoilers. The existing root README and its XP tracking are preserved separately.
 
 Category READMEs are navigation, not competing sources of truth. Add concise record links as approved content arrives. Retrieve individual records on demand, not the entire repository.

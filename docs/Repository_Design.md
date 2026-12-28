@@ -32,9 +32,11 @@ Indexes are navigation. Player copies and Foundry exports are derivative: revise
 
 History is append-oriented: correct errors transparently rather than silently rewriting events. Current state is updated in place. A pre-session inventory is not necessarily current stock after purchases.
 
-## Storage and privacy
+## Public access, contribution and storage
 
-Git provides history and review, not a substitute for backup. Keep a local clone or separate backup. Large assets and licensed references belong in separately controlled storage, with pointers where appropriate. Do not commit credentials or unnecessary personal information. Verify private visibility before adding real campaign material. Do not share the entire DM repository with players merely because it contains handouts.
+Public visibility is an intentional design choice: open access makes it easier for people and agents to inspect, critique and contribute to the campaign. Spoilers are an accepted tradeoff. DM-only labels and player-safe handouts help readers choose what to read; they are not access control. Public participation does not confer authority to change canon; see [contribution guidelines](../CONTRIBUTING.md).
+
+Git provides history and review, not a substitute for backup. Keep a local clone or separate backup. Large assets and material not authorized for redistribution belong in separately controlled storage, with pointers where appropriate. Do not commit credentials, private personal information, or third-party material without appropriate redistribution rights. Review original imports and VTT exports for those issues before publication. A public repository does not by itself grant an open-source or open-content license; licensing remains a separate decision.
 
 ## Deferred decisions
 

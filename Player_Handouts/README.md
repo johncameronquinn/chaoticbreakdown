@@ -1,3 +1,3 @@
 # Player handouts
 
-Reviewed, player-safe material only. Keep source provenance in the DM repository or publication manifest, not spoiler-bearing links in published handouts. Export/share only reviewed individual files. This folder is not a privacy boundary.
+Reviewed, spoiler-free material intended for direct use by players. The repository is public by design; readers choose whether to browse DM-facing content. Keep source provenance in the relevant reference or publication manifest rather than spoiler-bearing links in handouts. Review individual exports before distributing them during play. This folder is an audience convention, not a privacy boundary.
