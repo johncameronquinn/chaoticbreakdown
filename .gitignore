@@ -1,5 +1,6 @@
-# Local Obsidian UI and plugin settings (not shared campaign data)
-.obsidian/
+# Obsidian: share link settings, ignore personal UI state
+.obsidian/*
+!.obsidian/app.json
 .trash/
 .DS_Store
 Thumbs.db

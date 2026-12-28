@@ -34,3 +34,6 @@ VCS History of people's XP vals, for audit trail & ease of update.
 - 3/29/2026 - Completed Encounter B `+3500`, H `+3500`, A `+3500`, Y `+3500`, O `+3500`, K `+3500`
 - 10/18/2026 - Completed Encounter B `+4600`, H`+4600`, A `+4600`, Y `+4600`, O `+4600`, K `+4600` 
 - 11/08/2026 - Completed Encounter B `+350`, H`+350`, A `+350`, Y `+350`, O `+350`, K `+350` 
+
+## Campaign files
+This repository also holds the campaign layout. [Where things go](docs/conventions.md) lists every folder. Only `Player/` is spoiler-free.

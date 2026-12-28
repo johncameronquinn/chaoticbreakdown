@@ -1,26 +1,28 @@
 # Agent instructions
 
-## Authority and retrieval
+A D&D campaign repository, written by its DM. Records are Markdown; naming, frontmatter and link rules are in [docs/conventions.md](docs/conventions.md).
 
-- Start with Campaign_Index.md; read relevant records and linked sources rather than loading the whole repository.
-- Explicit DM decisions override earlier material. Approved canon governs durable facts; session logs establish events; state files establish latest recorded status; adventures establish preparation, not events.
-- Do not promote brainstorms, optional variants, unresolved questions or unplayed preparation to canon. Ask before promoting major new facts.
-- Flag conflicts with exact source references; do not silently reconcile them. Record unknowns explicitly.
-- The repository is intentionally public to enable contribution and assistance. DM-only labels identify intended audience and spoilers, not access restrictions. Readers may choose whether to read spoilers. Before importing, exclude credentials, private personal information, and material not authorized for public redistribution.
+## Map
 
-## Authoring
+- `World/` — people, places, factions, lore and items of the setting.
+- `Table/` — system, house rules and table agreements.
+- `Party/` — player characters and shared treasury.
+- `Prep/` — next session and adventures; not yet played.
+- `Sessions/` — what happened, one file per session played.
+- `State/` — current party position, open threads and shop stock.
+- `Player/` — spoiler-free material for players.
+- `Sources/` — imported originals, unchanged.
+- `Foundry/` — VTT exports, derived from the records above.
+- `Templates/` — blank records to copy.
+- `README.md` — XP totals and ledger.
+- `CONTRIBUTING.md` — how outside contributors help.
 
-- Maintain one authoritative home per fact; link rather than duplicate.
-- Keep current party location only in Campaign_State/Party_Status.md once created. Historical logs may describe where events occurred.
-- Use concise Markdown, stable filenames, relative links, status, audience and provenance.
-- Separate player-facing read-aloud, DM notes, mechanics, and optional variants. Keep secrets out of handouts and player exports.
-- Location guides should list locations, one-sentence descriptions and supported actions; DM counterparts should include concise one-paragraph read-aloud descriptions, dimensions and interactables when applicable, plus short follow-up blurbs.
-- Preserve established gameplay and setting rules. Respect player agency; do not prescribe outcomes or automatically scale encounters to the party.
-- Keep generated VTT data separate from narrative canon; record system/version and validation status.
+## Rules
 
-## Change workflow
-
-- Welcome public contributions through issues and PRs; follow CONTRIBUTING.md. Use a branch and PR for substantive changes; describe evidence, affected records, uncertainties, and proposed canon changes.
-- After play, append a dated session record and update relevant state and approved references together. Never convert unused preparation into history.
-- Never interpret missing data as zero, completed, or false. Do not modify existing XP tracking without explicit instruction.
-- Require DM review before merging substantive changes.
+- When records disagree, the higher one wins: DM ruling, session log, canon record, prep, draft. Report the conflict with both paths; the DM settles it.
+- Prep and `status: draft` records have not happened and are not true yet. Only the DM makes something canon.
+- Unknown is not zero, complete or false. Write "unknown".
+- Each fact has one home; link to it from everywhere else.
+- The repository is public on purpose and spoilers are welcome in it. Keep them out of `Player/`, and keep credentials, personal details and text you may not redistribute out of every file.
+- Change XP only when the DM asks.
+- Work on a branch and open a PR; the DM merges.

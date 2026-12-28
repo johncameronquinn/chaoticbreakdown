@@ -1,17 +1,22 @@
-# [Adventure title]
+# [Adventure]
 
-- Status: prepared
-- Audience: DM
-- Sources: [references]
+[Premise in a sentence or two.]
 
-## Premise and hooks
+- **Hooks:**
+- **Ties to the world:** [links]
 
-## Locations and supported actions
+## Situation
 
-## Player-facing read-aloud
+[Who wants what, and what happens if the party does nothing.]
 
-## DM-only context and mechanics
+## Locations
 
-## Outcomes and consequences
+[Link the DM guide.]
 
-## Optional variants and unresolved details
+## Encounters
+
+## Rewards
+
+## Possible outcomes
+
+## Optional variants
